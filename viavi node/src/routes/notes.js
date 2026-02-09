@@ -26,6 +26,7 @@ router.delete("/:id", async (req, res) => {
 });
 
 router.post("/bulk", async (req, res) => {
+  const notes = req.body;
   try {
     const docs = await Note.insertMany(notes, { ordered: false });
 
